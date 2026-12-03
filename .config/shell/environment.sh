@@ -93,3 +93,5 @@ export DO_NOT_TRACK=1
 export GOTELEMETRY=off
 export CHECKPOINT_DISABLE=1
 export GH_TELEMETRY=false
+export GLAB_CHECK_UPDATE=false
+export GLAB_SEND_TELEMETRY=false
